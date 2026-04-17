@@ -1,0 +1,144 @@
+
+.sessions-page {
+  padding: 2rem 0;
+}
+
+.sessions-header {
+  margin-bottom: 3rem;
+}
+
+.sessions-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.highlight {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.session-item {
+  display: grid;
+  grid-template-columns: 1.4fr 1.6fr auto;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  gap: 2rem;
+  transition: all 0.3s ease;
+}
+
+.session-item.unavailable {
+  opacity: 0.7;
+}
+
+.movie-mini-info {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.movie-mini-info img {
+  width: 70px;
+  height: 95px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.session-badges {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.hall-badge {
+  font-size: 0.7rem;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.avail-badge {
+  font-size: 0.7rem;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.avail-badge.success {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--accent-green);
+}
+
+.avail-badge.danger {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--accent-red);
+}
+
+.hall-badge.vip {
+  background: var(--accent-gold);
+  color: #000;
+}
+
+.hall-badge.standard {
+  background: var(--primary);
+  color: #fff;
+}
+
+.session-details {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: flex-start;
+}
+
+.detail {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.free-time {
+  color: var(--accent-green) !important;
+  font-weight: 700;
+}
+
+.book-btn {
+  background: var(--primary);
+  color: white;
+  padding: 0.8rem 2rem;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.book-btn:disabled {
+  background: #334155;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+@media (max-width: 992px) {
+  .session-item {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .session-details {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .book-btn { width: 100%; }
+}

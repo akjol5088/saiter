@@ -1,0 +1,53 @@
+
+.seat {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seat:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+  z-index: 10;
+}
+
+.seat.occupied {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.seat.selected {
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.seat-tooltip {
+  display: none;
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: black;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.seat:hover .seat-tooltip {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .seat {
+    width: 20px;
+    height: 20px;
+  }
+}
